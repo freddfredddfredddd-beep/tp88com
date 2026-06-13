@@ -1,0 +1,409 @@
+
+
+
+
+
+<!DOCTYPE html>
+<html amp lang="id-ID">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,minimum-scale=1,initial-scale=1" />
+  <title>TEMPUR88 > Panduan Bermain Game Online Terpercaya</title>
+  <meta name="description" content="TEMPUR88 menghadirkan panduan bermain game online terpercaya dengan panduan mudah, akses cepat, dan informasi yang dirancang untuk membantu pengguna memahami alur permainan secara lebih praktis dan nyaman." />
+  <meta name="robots" content="index,follow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://tempur88-home.it.com/tp1/pavtp88.png" rel="shortcut icon" type="image/x-icon" />
+  <link rel="canonical" href="https://tempur88.com/" />
+  <meta property="og:url" content="https://tempur88.com/" />
+  <meta property="og:site_name" content="tempur88" />
+  <meta property="og:image" content="https://tempur88-home.it.com/tp1/bantp41.png" />
+  <script async src="https://cdn.ampproject.org/v0.js"></script>
+  <style amp-boilerplate>body{-webkit-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-moz-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-ms-animation:-amp-start 8s steps(1,end) 0s 1 normal both;animation:-amp-start 8s steps(1,end) 0s 1 normal both}@-webkit-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-moz-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-ms-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-o-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}</style>
+  <noscript><style amp-boilerplate>body{-webkit-animation:none;-moz-animation:none;-ms-animation:none;animation:none}</style></noscript>
+
+  <style amp-custom>
+    /* ── VARIABLES ── */
+    :root {
+      --gld: #FFD700;
+      --gmd: #C9A84C;
+      --gdp: #8B6914;
+      --wht: #FFFFFF;
+    }
+
+    /* ── BASE ── */
+    html, body, div, span, p, a { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      /* Single optimized background — no stacked radial-gradients */
+      background: #0a0000;
+      /* One static gradient baked in, no animation */
+      background-image: linear-gradient(160deg, #1a0000 0%, #030303 45%, #050505 100%);
+      color: var(--wht);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* ── PAGE ── */
+    .page {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 0 20px 60px;
+      min-height: 100vh;
+    }
+
+    /* ── STATIC BG ACCENT (no animation, no blur) ── */
+    .bg-top {
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 320px;
+      background: radial-gradient(ellipse 90% 100% at 50% 0%, rgba(139,0,0,0.45) 0%, transparent 100%);
+      pointer-events: none;
+      z-index: 0;
+    }
+    .bg-bot {
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 200px;
+      background: radial-gradient(ellipse 70% 100% at 20% 100%, rgba(100,65,0,0.22) 0%, transparent 100%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* ── CONTENT ── */
+    .cnt { position: relative; z-index: 1; width: 100%; display: flex; flex-direction: column; align-items: center; }
+
+    /* ── CROWN BAR ── */
+    .crown-bar { width:100%;max-width:480px;display:flex;align-items:center;justify-content:center;gap:10px;padding:18px 0 10px; }
+    .cline { flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gmd),transparent); }
+    .cdm  { display:flex;gap:6px;align-items:center; }
+    .dm   { width:6px;height:6px;background:var(--gld);transform:rotate(45deg);box-shadow:0 0 5px var(--gld); }
+    .dms  { width:4px;height:4px;background:var(--gld);transform:rotate(45deg);opacity:0.6; }
+
+    /* ── LOGO ZONE ── */
+    .logo-zone { display:flex;flex-direction:column;align-items:center;margin-bottom:8px; }
+    .logo-frame { position:relative;width:130px;height:130px;display:flex;align-items:center;justify-content:center;margin-bottom:14px; }
+
+    /* Rings — only 2 spinning (was 3), no box-shadow on animated */
+    .lr-o {
+      position:absolute;top:0;left:0;right:0;bottom:0;
+      border-radius:50%;
+      border:2px solid transparent;
+      border-top-color:var(--gld);
+      border-bottom-color:var(--gmd);
+      animation:spr 6s linear infinite;
+      /* box-shadow removed from animated element */
+    }
+    /* Static glow ring replaces the animated inner glow */
+    .lr-glow {
+      position:absolute;top:0;left:0;right:0;bottom:0;
+      border-radius:50%;
+      box-shadow:0 0 16px rgba(201,168,76,0.28);
+      pointer-events:none;
+    }
+    .lr-i {
+      position:absolute;top:14px;left:14px;right:14px;bottom:14px;
+      border-radius:50%;
+      border:1px dashed rgba(255,215,0,0.22);
+      animation:sprr 12s linear infinite;
+    }
+    /* Removed lr-c (3rd ring) — saves one animation */
+    @keyframes spr  { to { transform:rotate(360deg); } }
+    @keyframes sprr { to { transform:rotate(-360deg); } }
+
+    .logo-img-wrap {
+      position:relative;z-index:2;
+      width:90px;height:90px;
+      display:flex;align-items:center;justify-content:center;
+      overflow:hidden;border-radius:50%;
+    }
+    .logo-gif-wrap { display:flex;justify-content:center;align-items:center;margin-top:4px; }
+    .tagline { font-family:'DM Sans',sans-serif;font-size:9px;font-weight:500;letter-spacing:5px;color:var(--gmd);text-transform:uppercase;text-align:center;margin-top:6px;opacity:0.85; }
+
+    /* ── DIVIDER ── */
+    .dvd { width:100%;max-width:380px;display:flex;align-items:center;gap:12px;margin:20px 0; }
+    .dvl { flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(201,168,76,0.5),transparent); }
+    .dvg { font-size:10px;color:var(--gld); }
+
+    /* ── LIVE TICKER ── */
+    .ticker-wrap {
+      width:100%;max-width:400px;
+      background:rgba(255,215,0,0.05);
+      border:1px solid rgba(255,215,0,0.16);
+      border-radius:6px;
+      overflow:hidden;padding:7px 0;
+      margin-bottom:20px;position:relative;
+    }
+    .ticker-lbl { position:absolute;left:10px;top:50%;transform:translateY(-50%);font-size:8px;font-weight:700;letter-spacing:1px;color:#ff4444;z-index:2;white-space:nowrap; }
+    .ticker-inner { padding-left:68px;overflow:hidden; }
+    .ticker-text { display:inline-block;font-size:9px;letter-spacing:1.5px;color:rgba(255,255,255,0.82);white-space:nowrap;text-transform:uppercase;animation:ts 24s linear infinite; }
+    @keyframes ts { from{transform:translateX(100vw);} to{transform:translateX(-100%);} }
+
+    /* ── BANNER ── */
+    .bwrap { width:100%;max-width:400px;position:relative;margin-bottom:22px; }
+    .bframe { position:relative;border-radius:16px;overflow:hidden;border:1px solid rgba(201,168,76,0.36); }
+
+    /* Corner accents — static, no animation */
+    .bc { position:absolute;width:26px;height:26px;z-index:3;pointer-events:none; }
+    .bc-tl{top:0;left:0;} .bc-tr{top:0;right:0;} .bc-bl{bottom:0;left:0;} .bc-br{bottom:0;right:0;}
+    .bc-tl::before{content:'';position:absolute;top:0;left:0;width:2px;height:20px;background:var(--gld);}
+    .bc-tl::after {content:'';position:absolute;top:0;left:0;width:20px;height:2px;background:var(--gld);}
+    .bc-tr::before{content:'';position:absolute;top:0;right:0;width:2px;height:20px;background:var(--gld);}
+    .bc-tr::after {content:'';position:absolute;top:0;right:0;width:20px;height:2px;background:var(--gld);}
+    .bc-bl::before{content:'';position:absolute;bottom:0;left:0;width:2px;height:20px;background:var(--gld);}
+    .bc-bl::after {content:'';position:absolute;bottom:0;left:0;width:20px;height:2px;background:var(--gld);}
+    .bc-br::before{content:'';position:absolute;bottom:0;right:0;width:2px;height:20px;background:var(--gld);}
+    .bc-br::after {content:'';position:absolute;bottom:0;right:0;width:20px;height:2px;background:var(--gld);}
+    /* Scan line removed — was repainting entire banner on every frame */
+
+    /* ── STATS ── */
+    .stats-row { width:100%;max-width:400px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin:0 0 22px; }
+    .sbox { background:rgba(12,8,4,0.75);border:1px solid rgba(201,168,76,0.16);border-radius:10px;padding:12px 8px;text-align:center;position:relative;overflow:hidden; }
+    .sbox::after { content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--gmd),transparent); }
+    .snum { font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:2px;color:var(--gld);display:block; }
+    .slbl { font-size:7px;letter-spacing:1.5px;color:rgba(201,168,76,0.58);text-transform:uppercase;margin-top:3px;display:block; }
+
+    /* ── BTN STACK ── */
+    .bstack { width:100%;max-width:400px;display:flex;flex-direction:column;gap:13px; }
+
+    /* PRIMARY CARD — shimmer only on LOGIN card, not all cards */
+    .cp {
+      position:relative;border-radius:14px;overflow:hidden;
+      background:linear-gradient(135deg,rgba(25,8,0,0.96),rgba(40,15,0,0.96));
+      border:1px solid rgba(201,168,76,0.52);
+    }
+    .cp-r { border-color:rgba(180,0,0,0.42); }
+    .cp::before { content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:linear-gradient(135deg,rgba(255,215,0,0.055),transparent 55%);pointer-events:none; }
+
+    /* Shimmer only on .cp-shine — applied only to LOGIN card */
+    .cp-shine::after {
+      content:'';position:absolute;top:0;width:55%;height:100%;
+      background:linear-gradient(90deg,transparent,rgba(255,215,0,0.09),transparent);
+      animation:sh 4s ease-in-out infinite;
+      pointer-events:none;
+    }
+    @keyframes sh { from{transform:translateX(-200%);} to{transform:translateX(400%);} }
+
+    .ci { display:flex;align-items:center;justify-content:space-between;padding:13px 15px;position:relative;z-index:1; }
+    .cl { display:flex;align-items:center;gap:13px; }
+
+    .cbdg { width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0; }
+    .cbdg-g  { background:linear-gradient(135deg,rgba(180,130,0,0.2),rgba(100,60,0,0.35));border:1px solid rgba(255,215,0,0.42); }
+    .cbdg-r  { background:linear-gradient(135deg,rgba(139,0,0,0.3),rgba(80,0,0,0.42));border:1px solid rgba(180,0,0,0.42); }
+    .cbdg-gr { background:rgba(0,40,0,0.38);border:1px solid rgba(0,200,100,0.26);width:40px;height:40px; }
+    .cbdg-cr { background:rgba(40,0,0,0.38);border:1px solid rgba(180,0,0,0.26);width:40px;height:40px; }
+    .bi  { font-size:20px; }
+    .bis { font-size:18px; }
+
+    .ctg { display:flex;flex-direction:column;gap:4px; }
+    .ctit   { font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:3px;line-height:1;color:var(--wht); }
+    .ctit-g { font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:3px;line-height:1;color:var(--gld); }
+    .ctit-s { font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:2px;line-height:1;color:#dddddd; }
+    .csub   { font-size:9px;font-weight:500;letter-spacing:2px;color:rgba(201,168,76,0.62);text-transform:uppercase; }
+    .csub-r { color:rgba(220,80,80,0.78); }
+    .csub-g { color:rgba(0,220,100,0.62); }
+    .csub-p { color:rgba(190,60,255,0.82); }
+
+    /* STATUS PILL */
+    .spill { display:inline-flex;align-items:center;gap:5px;background:rgba(0,80,0,0.26);border:1px solid rgba(0,200,0,0.26);border-radius:20px;padding:2px 8px;font-size:8px;letter-spacing:1px;color:#88ff88;text-transform:uppercase;font-weight:600; }
+    .sdot  { width:5px;height:5px;background:#00ff44;border-radius:50%;animation:bl 2s ease infinite; }
+    @keyframes bl { 0%,100%{opacity:1;} 50%{opacity:0.2;} }
+
+    /* CTA BUTTONS — no ::before shimmer animation, static */
+    .cta   { text-decoration:none;display:inline-flex;align-items:center;padding:11px 20px;border-radius:9px;font-family:'Bebas Neue',sans-serif;font-size:15px;letter-spacing:2px;white-space:nowrap;flex-shrink:0; }
+    .cta-g { background:linear-gradient(135deg,#FFD700,#C9A84C 50%,#8B6914);color:#1a0800;box-shadow:0 4px 14px rgba(255,215,0,0.32); }
+    .cta-o { background:transparent;color:var(--gld);border:1px solid rgba(201,168,76,0.52);font-size:12px;padding:9px 14px; }
+    .cta-gh{ background:rgba(139,0,0,0.13);color:#ff9999;border:1px solid rgba(180,0,0,0.36);font-size:12px;padding:9px 14px; }
+
+    /* SECONDARY CARD */
+    .cs { position:relative;border-radius:12px;overflow:hidden;background:rgba(12,8,8,0.76);border:1px solid rgba(201,168,76,0.12); }
+    .cs::before { content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(201,168,76,0.32),transparent); }
+
+    /* BOTTOM BANNER */
+    .bbot { width:100%;max-width:400px;margin:22px 0 0;border-radius:12px;overflow:hidden;border:1px solid rgba(201,168,76,0.2); }
+
+    /* FOOTER */
+    .ftr { margin-top:26px;display:flex;flex-direction:column;align-items:center;gap:10px; }
+    .fdv { display:flex;align-items:center;gap:10px;width:230px; }
+    .fln { flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(201,168,76,0.26),transparent); }
+    .fgm { font-size:8px;color:var(--gmd); }
+    .fcp { font-family:'Bebas Neue',sans-serif;font-size:11px;letter-spacing:3px;color:rgba(255,255,255,0.88);text-align:center;text-transform:uppercase; }
+    .fsp { font-size:9px;letter-spacing:2px;color:rgba(255,255,255,0.48);text-align:center; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width:360px) {
+      .ctit   { font-size:18px; }
+      .ctit-g { font-size:18px; }
+      .cta    { padding:10px 13px;font-size:13px; }
+      .tagline { font-size:8px;letter-spacing:3px; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+
+    <!-- Static bg accents (no animation, no blur filter) -->
+    <div class="bg-top"></div>
+    <div class="bg-bot"></div>
+
+    <div class="cnt">
+
+      <!-- Crown bar -->
+      <div class="crown-bar">
+        <div class="cline"></div>
+        <div class="cdm">
+          <div class="dms"></div>
+          <div class="dm"></div>
+          <div class="dms"></div>
+        </div>
+        <div class="cline"></div>
+      </div>
+
+      <!-- Logo zone -->
+      <div class="logo-zone">
+        <div class="logo-frame">
+          <div class="lr-glow"></div>
+          <div class="lr-o"></div>
+          <div class="lr-i"></div>
+          <!-- CENTER IMAGE: Ganti src dengan URL gambar/gif logo kamu -->
+          <div class="logo-img-wrap">
+            <a href="https://bit.ly/logintp8">
+              <amp-img src="https://tempur88-home.it.com/tp1/pavtp88.png" alt="TEMPUR88 LOGO" width="90" height="90" layout="fixed"></amp-img>
+            </a>
+          </div>
+        </div>
+        <div class="tagline">Slot 4D &nbsp;&middot;&nbsp; Slot Gacor Hari Ini &nbsp;&middot;&nbsp; WD Cepat</div>
+      </div>
+
+      <!-- Divider -->
+      <div class="dvd">
+        <div class="dvl"></div>
+        <div class="dvg">&#9670;</div>
+        <div class="dvl"></div>
+      </div>
+
+      <!-- Live ticker -->
+      <div class="ticker-wrap">
+        <div class="ticker-lbl">&#128308; LIVE</div>
+        <div class="ticker-inner">
+          <div class="ticker-text">TEMPUR88 > Panduan Bermain Game Online Terpercaya</div>
+        </div>
+      </div>
+
+      <!-- Banner -->
+      <div class="bwrap">
+        <div class="bframe">
+          <div class="bc bc-tl"></div>
+          <div class="bc bc-tr"></div>
+          <div class="bc bc-bl"></div>
+          <div class="bc bc-br"></div>
+          <amp-img src="https://tempur88-home.it.com/tp1/bantp41.png" width="500" height="500" layout="responsive" alt="TEMPUR88"></amp-img>
+        </div>
+      </div>
+
+      <!-- Stats -->
+      <div class="stats-row">
+        <div class="sbox">
+          <span class="snum">3.03M+</span>
+          <span class="slbl">Member Aktif</span>
+        </div>
+        <div class="sbox">
+          <span class="snum">93.03%</span>
+          <span class="slbl">Win Rate</span>
+        </div>
+        <div class="sbox">
+          <span class="snum">24/7</span>
+          <span class="slbl">Live Support</span>
+        </div>
+      </div>
+
+      <!-- Button stack -->
+      <div class="bstack">
+
+        <!-- LOGIN -->
+        <div class="cp cp-shine">
+          <div class="ci">
+            <div class="cl">
+              <div class="cbdg cbdg-g"><span class="bi">&#128273;</span></div>
+              <div class="ctg">
+                <div class="ctit-g">LOGIN</div>
+                <div class="csub">
+                  <div class="spill">
+                    <div class="sdot"></div>Slot Online
+                  </div>
+                </div>
+              </div>
+            </div>
+            <a href="https://bit.ly/logintp8" class="cta cta-g">MASUK &#9658;</a>
+          </div>
+        </div>
+
+        <!-- DAFTAR -->
+        <div class="cp cp-r">
+          <div class="ci">
+            <div class="cl">
+              <div class="cbdg cbdg-r"><span class="bi">&#9889;</span></div>
+              <div class="ctg">
+                <div class="ctit">DAFTAR</div>
+                <div class="csub csub-r">Bonus Member Baru Menanti</div>
+              </div>
+            </div>
+            <a href="https://bit.ly/logintp8" class="cta cta-g">GABUNG &#9658;</a>
+          </div>
+        </div>
+
+        <!-- BANTUAN -->
+        <div class="cs">
+          <div class="ci">
+            <div class="cl">
+              <div class="cbdg cbdg-gr"><span class="bis">&#128172;</span></div>
+              <div class="ctg">
+                <div class="ctit-s">BANTUAN</div>
+                <div class="csub csub-g">Pelayanan 24 Jam Non-Stop</div>
+              </div>
+            </div>
+            <a href="https://bit.ly/logintp8" class="cta cta-o">CS LIVE</a>
+          </div>
+        </div>
+
+        <!-- AGEN BOLA -->
+        <div class="cs">
+          <div class="ci">
+            <div class="cl">
+              <div class="cbdg cbdg-cr"><span class="bis">&#9917;</span></div>
+              <div class="ctg">
+                <div class="ctit-s">AGEN BETTING</div>
+                <div class="csub csub-p">TEMPUR88 &middot; Login Game Online</div>
+              </div>
+            </div>
+            <a href="https://bit.ly/logintp8" class="cta cta-gh">AKSES</a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom banner -->
+      <div class="bbot">
+        <amp-img src="https://tempur88-home.it.com/tp1/logotp88.png" width="800" height="133" layout="responsive" alt="TEMPUR88"></amp-img>
+      </div>
+
+      <!-- Footer -->
+      <div class="ftr">
+        <div class="fdv">
+          <div class="fln"></div>
+          <div class="fgm">&#11047;</div>
+          <div class="fln"></div>
+        </div>
+        <div class="fcp">&copy; 2026 TEMPUR88 &middot; All Rights Reserved</div>
+        <div class="fsp">Support by SEO PE</div>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>
